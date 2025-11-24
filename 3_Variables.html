@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+
+</head>
+
+<body>
+
+    <h3>What is a Variable?</h3>
+    <p>A variable is a container used to store data (like numbers, text, or values) in a program.</p>
+
+    <h4>Scopes ?</h4>
+
+    <ul>
+        <li>Global Scope</li>
+        <li>Function Scope</li>
+        <li>Local Scope</li>
+    </ul>
+
+    <h5>Global Scope</h5>
+    <p>A variable declared outside any function or block.</p>
+
+    <script>
+        let a = 10; // global variable
+
+        function show() {
+            console.log(a); // can access
+        }
+
+        show();
+        console.log(a); // also accessible here
+
+    </script>
+
+    <h5>Function Scope</h5>
+    <p>Variables declared with var inside a function are accessible only inside that function.</p>
+
+    <script>
+        function test() {
+            var x = 20;  // function scoped
+            console.log(x); // works
+        }
+
+        test();
+        console.log(x); // ❌ Error (x is not accessible)
+
+    </script>
+
+    <h5>Block Scope (let and const)</h5>
+    <p>Block scope means a variable is only accessible inside the pair of curly braces { } where it is declared.</p>
+
+    <script>
+        // Let
+        if (true) {
+            let x = 10;
+            console.log("Inside block:", x); // Works
+        }
+
+        console.log("Outside block:", x); // ❌ Error
+    </script>
+
+    <script>
+        // Const
+        if (true) {
+            const y = 50;
+            console.log("Inside block:", y); // Works
+        }
+
+        console.log("Outside block:", y); // ❌ Error
+    </script>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Types</title>
+</head>
+
+<body>
+    <h3>Data Types</h3>
+    <p>JavaScript has two main categories:</p>
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Category</th>
+            <th>Data Type</th>
+            <th>Description</th>
+        </tr> <!-- Primitive -->
+        <tr>
+            <td rowspan="7"><b>🟦 Primitive Data Types</b></td>
+            <td><b>String</b></td>
+            <td>Represents text data (characters inside quotes).</td>
+        </tr>
+        <tr>
+            <td><b>Number</b></td>
+            <td>Represents numeric values (integer or decimal).</td>
+        </tr>
+        <tr>
+            <td><b>Boolean</b></td>
+            <td>Represents logical values: true or false.</td>
+        </tr>
+        <tr>
+            <td><b>Undefined</b></td>
+            <td>Variable is declared but no value assigned.</td>
+        </tr>
+        <tr>
+            <td><b>Null</b></td>
+            <td>Represents empty or intentional "no value".</td>
+        </tr>
+        <tr>
+            <td><b>BigInt</b></td>
+            <td>Represents large integers beyond Number limit.</td>
+        </tr>
+        <tr>
+            <td><b>Symbol</b></td>
+            <td>Represents a unique and immutable identifier.</td>
+        </tr> <!-- Non-Primitive -->
+        <tr>
+            <td rowspan="3"><b>🟩 Non-Primitive (Reference) Types</b></td>
+            <td><b>Object</b></td>
+            <td>Collection of key–value pairs.</td>
+        </tr>
+        <tr>
+            <td><b>Array</b></td>
+            <td>Ordered list of values.</td>
+        </tr>
+        <tr>
+            <td><b>Function</b></td>
+            <td>Block of code designed to perform a task.</td>
+        </tr>
+    </table>
+
+    <h4>Primitive Data Types</h4>
+
+    <h5>String</h5>
+
+    <script>
+        let name = "Prem";
+        console.log(name);
+    </script>
+
+    <h5>Number</h5>
+
+    <script>
+        let age = 20;
+        let price = 99.99;
+        console.log(age, price);
+    </script>
+
+    <h5>Boolean</h5>
+
+    <script>
+        let isOnline = true;
+        console.log(isOnline);
+    </script>
+
+    <script>
+        let agees = 20;       // Number
+        let isAdult = true; // Boolean
+
+        console.log("Age:", agees);
+        console.log("Is Adult?", isAdult);
+    </script>
+
+    <script>
+        let marks = 75;
+        let isPass = marks >= 40;   // Boolean
+
+        console.log("Marks:", marks);
+        console.log("Pass:", isPass);
+    </script>
+
+
+    <h5>Undefined</h5>
+
+    <script>
+        let data;
+        console.log(data);
+    </script>
+
+    <h5>Null</h5>
+
+    <script>
+        let result = null;
+        console.log(result);
+    </script>
+
+    <h5>BigInt</h5>
+
+    <script>
+        let bigNumber = 98765432101234567890n;
+        console.log(bigNumber);
+    </script>
+
+    <h5>Symbol</h5>
+
+    <script>
+        let id = Symbol("id");
+        console.log(id);
+    </script>
+
+
+    <h4>Non-Primitive Types</h4>
+
+    <h4>Object</h4>
+
+    <script>
+        let student = {
+            name: "John",
+            age: 21
+        };
+        console.log(student);
+    </script>
+
+    <h4>Array</h4>
+
+    <script>
+        let colors = ["red", "green", "blue"];
+        console.log(colors);
+    </script>
+
+    <h4>Function</h4>
+
+    <script>
+        function greet() {
+            console.log("Hello!");
+        }
+        greet();
+    </script>
+
+
+    <h5>All Data Programs</h5>
+
+    <script>
+        let names = "Prem";               // String
+        let ages = 21;                    // Number
+        let isStudent = true;            // Boolean
+        let datas;                        // Undefined
+        let emptyValue = null;           // Null
+        let bigNum = 1234567890123456n;  // BigInt
+        let sym = Symbol("abc");         // Symbol
+
+        let person = { name: "Alex" };   // Object
+        let items = ["pen", "book"];     // Array
+
+        function hello() {               // Function
+            console.log("Hello World");
+        }
+
+        console.log(names, ages, isStudent, datas, emptyValue, bigNum, sym);
+        console.log(person);
+        console.log(items);
+        hello();
+    </script>
+
+</body>
+
+</html>
