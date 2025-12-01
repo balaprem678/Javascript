@@ -132,7 +132,7 @@
 
     <h4>Non-Primitive Types</h4>
 
-    <h4>Object</h4>
+    <h4 id="object">Object</h4>
 
     <script>
         let student = {
@@ -140,6 +140,8 @@
             age: 21
         };
         console.log(student);
+
+        document.getElementById("output").textContent = JSON.stringify(student);
     </script>
 
     <h4>Array</h4>

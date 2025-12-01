@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="container-fluid">
+    <div class="accordion row" id="accordionExample">
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                    aria-expanded="true" aria-controls="collapseOne">
+                    What is Javascrips?
+                </button>
+            </h6>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    javascript is widely used to a programing language, for and it used for interactive & dynamicaly
+                    working with web
+                    page and web application.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                    What is Closures ?
+                </button>
+            </h6>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    Closures are an ability of a function to remember the variables and functions that are declared in
+                    its outer
+                    scope.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    What is Promise ?
+                </button>
+            </h6>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    A promise in javascript is an object respresenting the eventual completion or failure of an
+                    asynchronous
+                    operation.
+
+                    <ul id="statusList">
+                        <li>Pending</li>
+                        <li>Resolved</li>
+                        <li>Rejected</li>
+                    </ul>
+
+                    <script>
+                        const items = document.querySelectorAll("#statusList li");
+
+                        items.forEach(item => {
+                            if (item.textContent === "Pending") {
+                                item.style.color = "orange";
+                            }
+                            else if (item.textContent === "Resolved") {
+                                item.style.color = "green";
+                            }
+                            else if (item.textContent === "Rejected") {
+                                item.style.color = "red";
+                            }
+                        });
+                    </script>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    Fetch API
+                </button>
+            </h6>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    Fetch API is a modern JavaScript method used to make HTTP requests (like GET, POST, PUT, DELETE).
+                    It returns a Promise, so we handle data using .then() or async/await.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    Evenet Loops
+                </button>
+            </h6>
+            <div id="collapseThree" class="accordi  on-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    Loops Excute code in single thread, but the event loops manage asynchronous task.\
+                    Tasks like setTimeout go to the queue and are excuted only after the call stack in clear.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    Dom Manipulatioin
+                </button>
+            </h6>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    we use js to access modify or create these lements making our web page came alive without the need
+                    to reload them.
+
+                    ex Create, insert, modifying, replacing, removing, updating.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    Async / Await
+                </button>
+            </h6>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    Async function return a promise, and await pauses excution until the promise resolve or reject.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    Spread Operator?
+                </button>
+            </h6>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    Spread Operator allow you to expand element of an everything, cloning, merging, function call.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    This Keyword
+                </button>
+            </h6>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    The value of this depends on how a function is called in object it refer to that object in global
+                    scope it refer to the global object.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                </button>
+            </h6>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item col-4">
+            <h6 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                </button>
+            </h6>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
